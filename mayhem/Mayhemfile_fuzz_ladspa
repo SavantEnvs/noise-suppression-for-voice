@@ -1,0 +1,9 @@
+project: savantenvs/noise-suppression-for-voice
+target: fuzz_ladspa
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ladspa/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ladspa
+    libfuzzer: true
+    timeout: 10

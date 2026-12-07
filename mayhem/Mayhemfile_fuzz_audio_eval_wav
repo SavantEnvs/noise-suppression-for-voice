@@ -1,0 +1,9 @@
+project: savantenvs/noise-suppression-for-voice
+target: fuzz_audio_eval_wav
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_audio_eval_wav/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_audio_eval_wav
+    libfuzzer: true
+    timeout: 10
